@@ -61,4 +61,7 @@ Parameter 0 of method linkDiscoverers in org.springframework.hateoas.config.Hate
 
 
 
+浏览器访问swagger 
+http://localhost:8080/swagger-ui.html
+
 
