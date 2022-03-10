@@ -1,0 +1,1 @@
+https://www.cnkirito.moe/event-1/
